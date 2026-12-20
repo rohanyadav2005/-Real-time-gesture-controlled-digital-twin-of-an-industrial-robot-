@@ -78,9 +78,6 @@ The robot description (`KR5sixxR650WP_description-master`) is a URDF/ROS package
 - [ ] Record and replay gesture trajectories
 - [ ] Collision detection with simulated obstacles
 
-## License
-
-*(Add a license — e.g. MIT — if you'd like others to freely use/modify this project.)*
 
 ## Author
 
